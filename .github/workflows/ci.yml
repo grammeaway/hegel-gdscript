@@ -43,7 +43,7 @@ jobs:
       - uses: ./.github/actions/setup-just
       - uses: ./.github/actions/setup-godot
         with:
-          version: 4.7.2
+          version: "4.8"
       - run: just build
       - run: just import
       - run: just test

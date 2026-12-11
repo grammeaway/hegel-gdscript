@@ -2,6 +2,12 @@
 
 All notable changes to hegel-gdscript are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Tested on Godot 4.8. The 0.1.0 package works on it unchanged.
+
 ## [0.1.0] - 2026-10-25
 
 The first release: a property-based testing addon for Godot 4.5 and newer, on Hegel's engine (libhegel 0.48.0), for Linux x86_64, Windows x86_64 and macOS arm64.

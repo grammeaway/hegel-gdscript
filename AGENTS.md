@@ -20,7 +20,7 @@ The Rust toolchain is pinned in `rust-toolchain.toml`.
 
 ## CI and releases
 
-- `.github/workflows/ci.yml`, on every push and pull request: `lint`; `test` on ubuntu-latest, windows-latest and macos-15 (build, import, test, then package and smoke-test); `floor`, the suite on Godot 4.5.2, the `compatibility_minimum`.
+- `.github/workflows/ci.yml`, on every push and pull request: `lint`; `test` on Godot 4.8, on ubuntu-latest, windows-latest and macos-15 (build, import, test, then package and smoke-test); `floor`, the suite on Godot 4.5.2, the `compatibility_minimum`.
 - `.github/workflows/release.yml`, on a `v*` tag: builds the three libraries (the dylib signed ad hoc), packages them, smoke-tests the zip on all three platforms, and publishes a GitHub release with it. Its notes are CHANGELOG.md's section for the version; a pre-release tag (`v0.1.0-rc.1`) takes `Unreleased` and is marked a pre-release.
 - To release: move `Unreleased` to `## [<version>] - <date>` in CHANGELOG.md, set the version in `rust/Cargo.toml`, commit, then tag `v<version>` and push the tag.
 - Shared setup lives in `.github/actions/`: `setup-rust`, `setup-just` and `setup-godot`. Actions are pinned to commit SHAs with a version comment; downloaded tools (just, Godot) are pinned and checked against their release checksums. Each action's description says how to bump it.

@@ -77,9 +77,9 @@ godot --headless --path . -s res://addons/hegel/cli/run.gd -- res://tests/proper
 
 ## Building from source
 
-Building needs Rust (through rustup), [`just`](https://github.com/casey/just), [`uv`](https://docs.astral.sh/uv/) and Godot 4.7. `just build` builds the native library into `addons/hegel/bin/`, and `just check` runs the lints and the test suite. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Building needs Rust (through rustup), [`just`](https://github.com/casey/just), [`uv`](https://docs.astral.sh/uv/) and Godot 4.7 or newer. `just build` builds the native library into `addons/hegel/bin/`, and `just check` runs the lints and the test suite. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-CI builds and tests every push on Linux, Windows and macOS, and on Godot 4.5, the oldest supported version. Releases are built by CI from a version tag: it packages the three libraries, checks that the zip runs a property in a fresh project on each platform, and publishes it.
+CI builds and tests every push on Godot 4.8 on Linux, Windows and macOS, and on Godot 4.5, the oldest supported version. Releases are built by CI from a version tag: it packages the three libraries, checks that the zip runs a property in a fresh project on each platform, and publishes it.
 
 ## License
 
